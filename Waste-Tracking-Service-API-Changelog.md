@@ -5,7 +5,7 @@ Learn here about API specification schema and documentation changes.
 ### Features
 
 - Line 97:<p>
-  **receiver** and **receipt** made mandatory in **receiveMovementRequest**
+  **receiver** and **receipt** made mandatory in **receiveMovementRequest**<p>
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-  Review/docs/Line97_image.png)
 - Line 97 and 102:<p>
   **organisationId** is changed to **organisationApiId**
