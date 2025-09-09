@@ -7,12 +7,11 @@ Learn here about API specification schema and documentation changes.
 - Line 97:<p>
   **receiver** and **receipt** made mandatory in **receiveMovementRequest**
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-  Review/docs/Line97_image.png)
-  ![alt text](<Screenshot 2025-09-09 195020.png>)
 - Line 97 and 102:<p>
   **organisationId** is changed to **organisationApiId**
 - Line 144:<p>
   **otherReferencesForMovement** now contains new object with properties **label** and **reference**.<p>
-![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line144_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line144_image.png)
 - Line: 183:<p>
   **description** expanded to include links to official EWC web site catalog.
 - Line 245:<p>
