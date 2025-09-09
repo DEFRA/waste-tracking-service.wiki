@@ -4,6 +4,9 @@ Learn here about API specification schema and documentation changes.
 ## 01 October 2025
 ### Features
 
+- Line 97:<p>
+  **receiver** and **receipt** made mandatory in **receiveMovementRequest**
+  ![alt text](<Screenshot 2025-09-09 195020.png>)
 - Line 97 and 102:<p>
   **organisationId** is changed to **organisationApiId**
 - Line 144:<p>
