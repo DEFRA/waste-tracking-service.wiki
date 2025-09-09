@@ -8,7 +8,7 @@ Learn here about API specification schema and documentation changes.
   **organisationId** is changed to **organisationApiId**
 - Line 144:<p>
   **otherReferencesForMovement** now contains new object with properties **label** and **reference**.<p>
-![alt text](/docs/Line144_image.png)
+![alt text](../docs/Line144_image.png)
 - Line: 183:<p>
   **description** expanded to include links to official EWC web site catalog.
 - Line 245:<p>
