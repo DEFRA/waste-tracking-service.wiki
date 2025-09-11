@@ -15,11 +15,17 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line: 183:<p>
   **description** expanded to include links to official EWC web site catalog.
 - Line 245:<p>
-  **description** improved for clarity <p>
+  **description** improved for clarity i.e. better links to information. <p>
 - Line 284:<p>
-  **description** improved for clarity
- - Line 286:<p>
-  **description** expanded to include links to official Hazard codes web site.   
+  **description** improved for clarity on the description of why the value is boolean.
+- Line 286:<p>
+  **description** expanded to include links to official Hazard codes web site.
+- Line 329:<p> 
+  **description** improved description of registrationNumber to include clearer listing of codes for Home Nations. 
+- Line 405:<p>
+  ditto as 329
+- Line 446:<p>
+  ditto as 329
 - Line 477:<p>
   **description** expanded to include links to official D&R codes web site.
 - Line 562:<p>
