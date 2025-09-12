@@ -1,7 +1,7 @@
 # Waste Tracking Service API Changelog
 Use this Changelog to learn about API specification schema and documentation changes.
 
-## 15 September 2025
+## 12 September 2025
 ### Features
 
 - Line 97:<p>
