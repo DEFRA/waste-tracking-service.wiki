@@ -6,12 +6,12 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 97:<p>
   **receiver** and **receipt** made mandatory in **receiveMovementRequest**<p>
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line97_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/changelog/Line97_image.png)
 - Line 90, 97 and 102:<p>2
   **organisationId** is changed to **organisationApiId**
 - Line 144:<p>
   **otherReferencesForMovement** now contains new object with properties **label** and **reference**.<p>
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line144_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/changelog/Line144_image.png)
 - Line 183:<p>
   **description** expanded to include links to official EWC web site catalog.
 - Line 245:<p>
@@ -24,12 +24,12 @@ Use this Changelog to learn about API specification schema and documentation cha
   **description** expanded to include links to official Hazard codes web site.
 - Line 329:<p> 
   **description** improved description of registrationNumber for carrier and BrokeOrDealer to include clearer listing of codes for Home Nations. 
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/changelog//Line.png)
 - Line 405:<p>
   ditto as 329
 - Line 467:<p>
   **description** improved description of authorisationNumber for receiver to include clearer listing of codes for Home Nations.
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/docs/Line446_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492-Post-Publication-Review/changelog//Line446_image.png)
 - Line 477:<p>
   **description** expanded to include links to official D&R codes web site.
 - Line 562:<p>
