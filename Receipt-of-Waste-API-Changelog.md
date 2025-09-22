@@ -15,6 +15,7 @@ Use this Changelog to learn about API specification schema and documentation cha
   carrier object removed requirement mandatory for "meansOfTransport"
 - Line 505:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492_sept15_review/changelog/Line505_image.png)
 - Line 592, 600, 606 and 610:<p>
   **postCode** changed to **postcode**
 
