@@ -14,7 +14,7 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 353:<p>
   carrier object removed requirement mandatory for "meansOfTransport"
 - Line 505:<p>
-  **regulatoryPositionStatement** description further clarified and new links to home nation government sites. 
+  **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
 - Line 592, 600, 606 and 610:<p>
   **postCode** changed to **postcode**
 
