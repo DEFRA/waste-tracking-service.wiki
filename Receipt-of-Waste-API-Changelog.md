@@ -1,6 +1,11 @@
 # Receipt of Waste API Changelog 
 Use this Changelog to learn about API specification schema and documentation changes.
+## 26 September 2025
+### Features
 
+- Line 89:<p>
+  description updated to include **receiver** and **receipt** as mandatory parameters
+  
 ## 15 September 2025
 ### Features
 
