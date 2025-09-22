@@ -5,7 +5,21 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 89:<p>
   description updated to include **receiver** and **receipt** as mandatory parameters
-  
+- Line 237:<p>
+  **typeOfContainers** nullable changed from true to false.
+- Line 269:<p>
+  description improved.
+- Line 289:<p>
+  description updated with new option for POPs name "Carrier did not provide detail".
+- Line 353:<p>
+  carrier object removed requirement mandatory for "meansOfTransport"
+- Line 505:<p>
+  **regulatoryPositionStatement** description further clarified and new links to home nation government sites. 
+- Line 592, 600, 606 and 610:<p>
+  **postCode** changed to **postcode**
+
+
+
 ## 15 September 2025
 ### Features
 
