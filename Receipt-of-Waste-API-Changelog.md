@@ -13,12 +13,22 @@ Use this Changelog to learn about API specification schema and documentation cha
   Change to schema **WasteItem** new field for **pops** is **sourceOfComponents** Uses an enum to list the options of permitted sources.
 - Line 283:<p>
   new description for new field **sourceOfComponents**
+  Business rule changed.
 - Line 298:<p>
   new **required** field for **components** **name**.
 - Line 301:<p>
-  Change to **pops** description from "Details not provided by carrier" to "Carrier did not provide detail
+  Change to **pops** description from "Details not provided by carrier" to "Carrier did not provide detail".
+  Business rule changed. 
+- Line 308:<p>
+  **concentration** description business rule changed. 
+- Line 312:<p>
+  New **description** section for **pops** with new business rules.
+- Line 350:<p>
+  Change to **example** as HP prefix is now permitted.
 - Line 353:<p>
   carrier object removed requirement mandatory for "meansOfTransport"
+- Line 379:<p>
+  Added as Required "meansOfTransport".
 - Line 505:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492_sept15_review/changelog/Line505_image.png)
