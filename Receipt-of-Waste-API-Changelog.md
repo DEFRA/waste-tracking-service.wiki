@@ -5,6 +5,8 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 89:<p>
   description updated to include **receiver** and **receipt** as mandatory parameters.
+- Line 234:<p>
+  example updated.
 - Line 237:<p>
   **typeOfContainers** nullable changed from true to false.
 - Line 270:<p>
@@ -16,24 +18,26 @@ Use this Changelog to learn about API specification schema and documentation cha
   Business rule changed.
 - Line 298:<p>
   new **required** field for **components** **name**.
-- Line 301:<p>
+- Line 304:<p>
   Change to **pops** description from "Details not provided by carrier" to "Carrier did not provide detail".
   Business rule changed. 
 - Line 308:<p>
   **concentration** description business rule changed. 
 - Line 312:<p>
   New **description** section for **pops** with new business rules.
-- Line 350:<p>
+- Line 358:<p>
   Change to **example** as HP prefix is now permitted.
-- Line 353:<p>
-  carrier object removed requirement mandatory for "meansOfTransport"
-- Line 379:<p>
-  Added as Required "meansOfTransport".
-- Line 505:<p>
+- Line 384:<p>
+  carrier **required** list adds "meansOfTransport".
+- Line 514:<p>
+  **authorisationNumbers** has a new description and table of business rules.
+- Line 534:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492_sept15_review/changelog/Line505_image.png)
-- Line 592, 600, 606 and 610:<p>
+- Line 626, 640, 606 and 6144:<p>
   **postCode** changed to **postcode**
+- Line 653:<p>
+  Improved key examples in **Responses** object.
 
 
 
