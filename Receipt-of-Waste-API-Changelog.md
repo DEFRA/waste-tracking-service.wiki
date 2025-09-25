@@ -4,13 +4,19 @@ Use this Changelog to learn about API specification schema and documentation cha
 ### Features
 
 - Line 89:<p>
-  description updated to include **receiver** and **receipt** as mandatory parameters
+  description updated to include **receiver** and **receipt** as mandatory parameters.
 - Line 237:<p>
   **typeOfContainers** nullable changed from true to false.
-- Line 269:<p>
-  description improved.
-- Line 289:<p>
-  description updated with new option for POPs name "Carrier did not provide detail".
+- Line 270:<p>
+  **containsPops** description improved.
+- Line 280:<p>
+  Change to schema **WasteItem** new field for **pops** is **sourceOfComponents** Uses an enum to list the options of permitted sources.
+- Line 283:<p>
+  new description for new field **sourceOfComponents**
+- Line 298:<p>
+  new **required** field for **components** **name**.
+- Line 301:<p>
+  Change to **pops** description from "Details not provided by carrier" to "Carrier did not provide detail
 - Line 353:<p>
   carrier object removed requirement mandatory for "meansOfTransport"
 - Line 505:<p>
