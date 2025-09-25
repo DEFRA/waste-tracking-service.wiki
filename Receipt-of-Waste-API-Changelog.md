@@ -34,7 +34,7 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 534:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492_sept15_review/changelog/Line505_image.png)
-- Line 626, 640, 606 and 6144:<p>
+- Line 626, 640, 606 and 614:<p>
   **postCode** changed to **postcode**
 - Line 653:<p>
   Improved key examples in **Responses** object.
