@@ -33,7 +33,7 @@ Use this Changelog to learn about API specification schema and documentation cha
   **authorisationNumbers** has a new description and table of business rules.
 - Line 558:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/main/changelog/Line505_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line505_image.png)
 - Line 626, 640, 606 and 614:<p>
   **postCode** changed to **postcode**
 - Line 670:<p>
@@ -46,12 +46,12 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 97:<p>
   **receiver** and **receipt** made mandatory in **receiveMovementRequest**<p>
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-760_diagram/changelog/Line97_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line97_image.png)
 - Line 90, 97 and 102:<p>2
   **organisationId** is changed to **organisationApiId**
 - Line 144:<p>
   **otherReferencesForMovement** now contains new object with properties **label** and **reference**.<p>
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-760_diagram/changelog/Line144_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line144_image.png)
 - Line 183:<p>
   **description** expanded to include links to official EWC web site catalog.
 - Line 245:<p>
