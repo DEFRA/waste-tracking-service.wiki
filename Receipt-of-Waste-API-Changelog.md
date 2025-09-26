@@ -29,14 +29,14 @@ Use this Changelog to learn about API specification schema and documentation cha
   Change to **example** as HP prefix is now permitted.
 - Line 384:<p>
   carrier **required** list adds "meansOfTransport".
-- Line 514:<p>
+- Line 515:<p>
   **authorisationNumbers** has a new description and table of business rules.
-- Line 534:<p>
+- Line 558:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-492_sept15_review/changelog/Line505_image.png)
 - Line 626, 640, 606 and 614:<p>
   **postCode** changed to **postcode**
-- Line 653:<p>
+- Line 670:<p>
   Improved key examples in **Responses** object.
 
 
