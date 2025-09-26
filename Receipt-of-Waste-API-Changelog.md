@@ -64,12 +64,12 @@ Use this Changelog to learn about API specification schema and documentation cha
   **description** expanded to include links to official Hazard codes web site.
 - Line 329:<p> 
   **description** improved description of registrationNumber for carrier and BrokeOrDealer to include clearer listing of codes for Home Nations. 
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-760_diagram/changelog/Line_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line.png)
 - Line 405:<p>
   ditto as 329
 - Line 467:<p>
   **description** improved description of authorisationNumber for receiver to include clearer listing of codes for Home Nations.
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-760_diagram/changelog/Line446_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line446_image.png)
 - Line 477:<p>
   **description** expanded to include links to official D&R codes web site.
 - Line 562:<p>
