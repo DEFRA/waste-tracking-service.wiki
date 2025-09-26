@@ -33,7 +33,7 @@ Use this Changelog to learn about API specification schema and documentation cha
   **authorisationNumbers** has a new description and table of business rules.
 - Line 558:<p>
   **regulatoryPositionStatement** description further clarified with new links to home nation government sites. 
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/Line505_image.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/DWT-760_diagram/changelog/Line505_image.png)
 - Line 626, 640, 606 and 614:<p>
   **postCode** changed to **postcode**
 - Line 670:<p>
