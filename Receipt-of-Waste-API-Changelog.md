@@ -16,7 +16,14 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 286:<p> 
   moved containsPops and containsHazardous to wasteItems object
 - Line 294:<p>
-- updated description to EWC codes and updated links
+  updated description to EWC codes and updated links
+- Line 352:<p>
+  corrected business rule
+- Line 356:<p>
+  moved containsPops to wasteItems object
+- Line 370:<p>
+  removed containsPops to wasteItems object  
+  
   
  
 
