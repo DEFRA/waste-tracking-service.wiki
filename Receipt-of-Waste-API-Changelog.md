@@ -3,16 +3,20 @@ Use this Changelog to learn about API specification schema and documentation cha
 ## 31 October 2025
 ### Features
 
-- Line 09:<p>
+- Line 07:<p>
   description changed to include new GET methods 
-- Line 36:<p>
+- Line 37:<p>
   schema change to include example as part of properties
-- Line 73:<p>
+- Line 74:<p>
   waste tracking id section removed
-- Line 86:<p>
+- Line 87:<p>
   new GET methods introduced
 - Line 190:<p>
   new description for hazardousWasteConsignmentCode
+- Line 228, 235 242:<p>
+  organisationApiId changed globally to API Code
+- Line 257:<p>
+  hazardousWasteConsignmentCode description updated
 - Line 286:<p> 
   moved containsPops and containsHazardous to wasteItems object
 - Line 294:<p>
@@ -22,7 +26,10 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 356:<p>
   moved containsPops to wasteItems object
 - Line 370:<p>
-  removed containsPops to wasteItems object  
+  removed containsPops to wasteItems object 
+- Line 397:<p>
+  updated POPs description with Code for each pop.
+-   
   
   
  
