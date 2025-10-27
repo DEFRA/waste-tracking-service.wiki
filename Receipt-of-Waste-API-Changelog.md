@@ -17,6 +17,10 @@ Use this Changelog to learn about API specification schema and documentation cha
   organisationApiId changed globally to API Code
 - Line 257:<p>
   hazardousWasteConsignmentCode description updated
+- Line 283:<p>
+  reasonForNoConsignmentCode description updated
+- Line 362:<p>
+  updated EWC description with improved links
 - Line 286:<p> 
   moved containsPops and containsHazardous to wasteItems object
 - Line 294:<p>
