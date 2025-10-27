@@ -1,5 +1,17 @@
 # Receipt of Waste API Changelog 
 Use this Changelog to learn about API specification schema and documentation changes.
+## 31 October 2025
+### Features
+
+- Line 09:<p>
+  description changed to include new GET methods 
+- Line 36:<p>
+  schema change to include example as part of properties
+  
+ 
+
+
+
 ## 26 September 2025
 ### Features
 
