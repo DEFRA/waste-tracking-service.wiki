@@ -13,8 +13,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   new GET methods introduced
 - Line 190:<p>
   new description for hazardousWasteConsignmentCode
-- Line 228, 235 242:<p>
-  organisationApiId changed globally to API Code
 - Line 257:<p>
   hazardousWasteConsignmentCode description updated
 - Line 283:<p>
