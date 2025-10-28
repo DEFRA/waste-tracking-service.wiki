@@ -31,7 +31,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   removed containsPops to wasteItems object 
 - Line 397:<p>
   updated POPs description with Code for each pop.
--   
   
   
  
