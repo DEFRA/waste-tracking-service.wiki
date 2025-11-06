@@ -7,9 +7,9 @@ Use this Changelog to learn about API specification schema and documentation cha
   description changed to include new GET methods 
 - Line 37:<p>
   schema change to include example as part of properties
-- Line 74:<p>
-  waste tracking id section removed
-- Line 87:<p>
+- Line 72:<p>
+  waste tracking id section and example removed
+- Line 85:<p>
   new GET methods introduced
 - Line 190:<p>
   new description for hazardousWasteConsignmentCode
@@ -17,6 +17,8 @@ Use this Changelog to learn about API specification schema and documentation cha
   hazardousWasteConsignmentCode description updated
 - Line 283:<p>
   reasonForNoConsignmentCode description updated
+- Line 285/292/295:<p>
+  organisationApiID changed to apiCode
 - Line 362:<p>
   updated EWC description with improved links
 - Line 286:<p> 
