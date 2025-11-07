@@ -4,33 +4,49 @@ Use this Changelog to learn about API specification schema and documentation cha
 ### Features
 
 - Line 07:<p>
-  description changed to include new GET methods 
+  description changed to include new GET methods
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)
 - Line 37:<p>
   schema change to include example as part of properties
 - Line 72:<p>
   waste tracking id section and example removed
 - Line 85:<p>
   new GET methods introduced
-- Line 190:<p>
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)
+- Line 269:<p>
+  new response description for GET pop names
+- Line 278/285/292:<p>
+  **receiveMovementRequest** description changed organisationApiId to apiCode
+- Line 307:<p>
   new description for hazardousWasteConsignmentCode
 - Line 257:<p>
   hazardousWasteConsignmentCode description updated
-- Line 283:<p>
+- Line 333:<p>
   reasonForNoConsignmentCode description updated
-- Line 285/292/295:<p>
-  organisationApiID changed to apiCode
-- Line 362:<p>
-  updated EWC description with improved links
-- Line 286:<p> 
+- Line 403/404:<p> 
   moved containsPops and containsHazardous to wasteItems object
-- Line 294:<p>
-  updated description to EWC codes and updated links
-- Line 352:<p>
-  corrected business rule
-- Line 356:<p>
+- Line 411:<p>
+  updated EWC description with improved links
+- Line 440:<p>
+- updated numberOfContainers description.
+- Line 448:<p>
+- updated typeOfContainers description.
+- Line 469:<p>
+  corrected business rule for typeOfContainers 
+- Line 472:<p>e
   moved containsPops to wasteItems object
-- Line 370:<p>
-  removed containsPops to wasteItems object 
+- Line 475:<p>
+  updated description for containsPops.
+- Line 483:<p>
+  moved Pops to wasteItems object 
+- Line 491:<p>
+  updated description for sourceOfComponents.
+- Line 509/511/514:<p>
+  changed component **name** to **code**
+- Line 513:<p>
+  updated description of POP to include POP code
+
+
 - Line 397:<p>
   updated POPs description with Code for each pop.
   
