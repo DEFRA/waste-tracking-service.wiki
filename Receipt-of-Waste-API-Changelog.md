@@ -84,7 +84,7 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 998:<p>
   changed validationResult example field to wasteItems[0].disposalOrRecoveryCodes
 - Line 1009:<p> 
-  changed address ** postCode** to **postcode**
+  changed address **postCode** to **postcode**
 
 ## 26 September 2025
 ### Features
