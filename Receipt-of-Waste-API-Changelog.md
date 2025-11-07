@@ -28,19 +28,19 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 411:<p>
   updated EWC description with improved links
 - Line 440:<p>
-- updated numberOfContainers description.
+- updated numberOfContainers description
 - Line 448:<p>
-- updated typeOfContainers description.
+- updated typeOfContainers description
 - Line 469:<p>
   corrected business rule for typeOfContainers 
 - Line 472:<p>e
   moved containsPops to wasteItems object
 - Line 475:<p>
-  updated description for containsPops.
+  updated description for containsPops
 - Line 483:<p>
   moved Pops to wasteItems object 
 - Line 491:<p>
-  updated description for sourceOfComponents.
+  updated description for sourceOfComponents
 - Line 509/511/514:<p>
   changed component **name** to **code**
 - Line 513:<p>
@@ -54,8 +54,16 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 661:<p>
   updated business rule
 - Line 664:<p>
-  updated description and business rule for list of POP components.
-- 
+  updated description and business rule for list of POP components
+- Line 672:<p>
+  removed containsHazardous to wasteItem object
+- Line 684:<p>
+  updated description of ourceOfComponents
+- Line 699:<p>
+  improved description and links to waste information sites
+
+
+
 
 
 
