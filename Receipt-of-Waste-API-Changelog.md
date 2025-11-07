@@ -1,6 +1,6 @@
 # Receipt of Waste API Changelog 
 Use this Changelog to learn about API specification schema and documentation changes.
-## 07 November2025
+## 07 November 2025
 ### Features
 
 - Line 07:<p>
@@ -66,16 +66,25 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 729:<p>
   added **minimum, exclusiveMinimum** and updated description for concentration of hazardous material
 - Line 749:<p>
-  updated description for carrier registrationNumber number
+  updated description for carrier registrationNumber 
 - Line 772:<p>
   updated description for reasonForNoRegistrationNumber
 - Line 798:<p>
   updated description for vehicleRegistration
 - Line 835:<p>
-  updated description for broker registrationNumber number
-
-
-
+  updated description for broker registrationNumber 
+- Line 880:<p>
+  updated description for receiver authorisationNumbers 
+- Line 936:<p>
+  updated description, business rule and example fields for receiver regulatoryPositionStatements
+- Line 956:<p>
+  updated and improved links to description of disposalOrRecoveryCode
+- Line 983:<p>
+  introduced **minimum** and **exclusiveMinimum** to amount fields
+- Line 998:<p>
+  changed validationResult example field to wasteItems[0].disposalOrRecoveryCodes
+- Line 1009:<p> 
+  changed address ** postCode** to **postcode**
 
 ## 26 September 2025
 ### Features
