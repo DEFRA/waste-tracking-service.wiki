@@ -16,7 +16,7 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 269:<p>
   new response description for GET pop names
 - Line 278/285/292:<p>
-  **receiveMovementRequest** description changed organisationApiId to apiCode
+  receiveMovementRequest description changed **organisationApiId** to **apiCode**
 - Line 307:<p>
   new description for hazardousWasteConsignmentCode
 - Line 257:<p>
@@ -45,13 +45,18 @@ Use this Changelog to learn about API specification schema and documentation cha
   changed component **name** to **code**
 - Line 513:<p>
   updated description of POP to include POP code
+- Line 653:<p>
+  updated business rule
+- Line 655:<p>
+  updated POP example with codes instead of names
+- Line 658/9:<p>
+  introduced **minimum** and **exclusiveMinimum**  to concentration fields
+- Line 661:<p>
+  updated business rule
+- Line 664:<p>
+  updated description and business rule for list of POP components.
+- 
 
-
-- Line 397:<p>
-  updated POPs description with Code for each pop.
-  
-  
- 
 
 
 
