@@ -16,31 +16,31 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 269:<p>
   new response description for GET pop names
 - Line 278/285/292:<p>
-  receiveMovementRequest description changed **organisationApiId** to **apiCode**
+  **receiveMovementRequest** description changed **organisationApiId** to **apiCode**
 - Line 307:<p>
-  new description for hazardousWasteConsignmentCode
+  new description for **hazardousWasteConsignmentCode**
 - Line 257:<p>
-  hazardousWasteConsignmentCode description updated
+  **hazardousWasteConsignmentCode** description updated
 - Line 333:<p>
-  reasonForNoConsignmentCode description updated
+  **reasonForNoConsignmentCode** description updated
 - Line 403/404:<p> 
-  moved containsPops and containsHazardous to wasteItems object
+  moved **containsPops** and **containsHazardous** to **wasteItems object**
 - Line 411:<p>
   updated EWC description with improved links
 - Line 440:<p>
-  updated numberOfContainers description
+  updated **numberOfContainers** description
 - Line 448:<p>
-  updated typeOfContainers description
+  updated **typeOfContainers** description
 - Line 469:<p>
-  corrected business rule for typeOfContainers 
+  corrected business rule for **typeOfContainers** 
 - Line 472:<p>
-  moved containsPops to wasteItems object
+  moved **containsPops** to **wasteItems** object
 - Line 475:<p>
-  updated description for containsPops
+  updated description for **containsPops**
 - Line 483:<p>
-  moved Pops to wasteItems object 
+  moved Pops to **wasteItems** object 
 - Line 491:<p>
-  updated description for sourceOfComponents
+  updated description for **sourceOfComponents**
 - Line 509/511/514:<p>
   changed component **name** to **code**
 - Line 513:<p>
@@ -56,9 +56,9 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 664:<p>
   updated description and business rule for list of POP components
 - Line 672:<p>
-  removed containsHazardous to wasteItem object
+  removed **containsHazardous** to **wasteItem** object
 - Line 684:<p>
-  updated description of ourceOfComponents
+  updated description of **sourceOfComponents**
 - Line 699:<p>
   improved description and links to waste information sites
 - Line 719:<p>
@@ -66,23 +66,23 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 729:<p>
   added **minimum, exclusiveMinimum** and updated description for concentration of hazardous material
 - Line 749:<p>
-  updated description for carrier registrationNumber 
+  updated description for carrier **registrationNumber**
 - Line 772:<p>
-  updated description for reasonForNoRegistrationNumber
+  updated description for **reasonForNoRegistrationNumber**
 - Line 798:<p>
-  updated description for vehicleRegistration
+  updated description for **vehicleRegistration**
 - Line 835:<p>
-  updated description for broker registrationNumber 
+  updated description for broker **registrationNumber**
 - Line 880:<p>
-  updated description for receiver authorisationNumbers 
+  updated description for receiver **authorisationNumbers**
 - Line 936:<p>
-  updated description, business rule and example fields for receiver regulatoryPositionStatements
+  updated description, business rule and example fields for receiver **regulatoryPositionStatements**
 - Line 956:<p>
-  updated and improved links to description of disposalOrRecoveryCode
+  updated and improved links to description of **disposalOrRecoveryCode**
 - Line 983:<p>
   introduced **minimum** and **exclusiveMinimum** to amount fields
 - Line 998:<p>
-  changed validationResult example field to wasteItems[0].disposalOrRecoveryCodes
+  changed **validationResult** example field to wasteItems[0].disposalOrRecoveryCodes
 - Line 1009:<p> 
   changed address **postCode** to **postcode**
 
