@@ -69,7 +69,10 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated description for carrier registrationNumber number
 - Line 772:<p>
   updated description for reasonForNoRegistrationNumber
-
+- Line 798:<p>
+  updated description for vehicleRegistration
+- Line 835:<p>
+  updated description for broker registrationNumber number
 
 
 
