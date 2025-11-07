@@ -33,7 +33,7 @@ Use this Changelog to learn about API specification schema and documentation cha
 - updated typeOfContainers description
 - Line 469:<p>
   corrected business rule for typeOfContainers 
-- Line 472:<p>e
+- Line 472:<p>
   moved containsPops to wasteItems object
 - Line 475:<p>
   updated description for containsPops
@@ -61,8 +61,14 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated description of ourceOfComponents
 - Line 699:<p>
   improved description and links to waste information sites
-
-
+- Line 719:<p>
+  added name to required for components of **hazCodes**
+- Line 729:<p>
+  added **minimum, exclusiveMinimum** and updated description for concentration of hazardous material
+- Line 749:<p>
+  updated description for carrier registrationNumber number
+- Line 772:<p>
+  updated description for reasonForNoRegistrationNumber
 
 
 
