@@ -28,9 +28,9 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 411:<p>
   updated EWC description with improved links
 - Line 440:<p>
-- updated numberOfContainers description
+  updated numberOfContainers description
 - Line 448:<p>
-- updated typeOfContainers description
+  updated typeOfContainers description
 - Line 469:<p>
   corrected business rule for typeOfContainers 
 - Line 472:<p>
