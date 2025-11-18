@@ -11,7 +11,7 @@ Use this Changelog to learn about API specification schema and documentation cha
   waste tracking id section and example removed
 - Line 85:<p>
   new GET methods introduced
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)
+  ![New Get Methods](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)
 - Line 269:<p>
   new response description for GET pop names
 - Line 278/285/292:<p>
