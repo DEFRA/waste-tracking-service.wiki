@@ -5,8 +5,6 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 07:<p>
   description changed to include new GET methods
-  [![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api-new-gets.png)
-  [![receivers only](initial-scope-receivers-only.png)](initial-scope-receivers-only.png)
 - Line 37:<p>
   schema change to include example as part of properties
 - Line 72:<p>
