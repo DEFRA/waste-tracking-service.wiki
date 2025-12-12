@@ -1,6 +1,6 @@
 # Receipt of Waste API Changelog 
 Use this Changelog to learn about API specification schema and documentation changes.
-## 07 November 2025
+## 07 November 2025 - December 12 2025
 ### Features
 
 - Line 06-23:<p>
