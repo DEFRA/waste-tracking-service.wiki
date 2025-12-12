@@ -24,29 +24,26 @@ Use this Changelog to learn about API specification schema and documentation cha
   moved **containsPops** and **containsHazardous** to **wasteItems object**
 - Line 434-440:<p>
   updated EWC description
-- 
-- Line 440:<p>
+- Line 444:<p>
+  **wasteDescription** description updated with new Note.
+- Line 466/486:<p>
   updated **numberOfContainers** description
-- Line 448:<p>
+- Line 466/486/489:<p>
   updated **typeOfContainers** description
-- Line 469:<p>
-  corrected business rule for **typeOfContainers** 
-- Line 472:<p>
-  moved **containsPops** to **wasteItems** object
-- Line 475:<p>
+- Line 491/492:<p>
+  moved **Pops** to **wasteItems** object
+- Line 495:<p>
   updated description for **containsPops**
-- Line 483:<p>
+- Line 498:<p>
   moved Pops to **wasteItems** object 
-- Line 491:<p>
-  updated description for **sourceOfComponents**
-- Line 509/511/514:<p>
+- Line 505:<p>
+  updated enum field and description for **sourceOfComponents**, changed CARRIER_PROVIDED to PROVIDED_WITH_WASTE
+- Line 526/531:<p>
   changed component **name** to **code**
-- Line 513:<p>
   updated description of POP to include POP code
-- Line 653:<p>
+  codes now presented in a table
   updated business rule
-- Line 655:<p>
-  updated POP example with codes instead of names
+  updated POP example with code instead of name
 - Line 658/9:<p>
   introduced **minimum** and **exclusiveMinimum**  to concentration fields
 - Line 661:<p>
