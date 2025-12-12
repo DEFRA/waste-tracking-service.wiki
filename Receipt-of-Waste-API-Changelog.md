@@ -3,29 +3,28 @@ Use this Changelog to learn about API specification schema and documentation cha
 ## 07 November 2025
 ### Features
 
-- Line 07:<p>
+- Line 06-23:<p>
   description changed to include new GET methods
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api_new_gets.png)
-- Line 37:<p>
-  schema change to include example as part of properties
-- Line 72:<p>
+- Line 40:<p>
+  schema changed to include example as part of properties
+- Line 76-78:<p>
   waste tracking id section and example removed
-- Line 85:<p>
-  new GET methods introduced
-- Line 269:<p>
-  new response description for GET pop names
-- Line 278/285/292:<p>
+- Line 89-280:<p>
+  new GET methods introduced. See Line 06 above.
+- Line 284/281/298/301:<p>
   **receiveMovementRequest** description changed **organisationApiId** to **apiCode**
-- Line 307:<p>
+- Line 313-326:<p>
   new description for **hazardousWasteConsignmentCode**
-- Line 257:<p>
-  **hazardousWasteConsignmentCode** description updated
-- Line 333:<p>
+- Line 334-366:<p>
   **reasonForNoConsignmentCode** description updated
-- Line 403/404:<p> 
+- Line 400:<p>
+  **specialHandlingRequirements** description updated
+- Line 425/426:<p> 
   moved **containsPops** and **containsHazardous** to **wasteItems object**
-- Line 411:<p>
-  updated EWC description with improved links
+- Line 434-440:<p>
+  updated EWC description
+- 
 - Line 440:<p>
   updated **numberOfContainers** description
 - Line 448:<p>
