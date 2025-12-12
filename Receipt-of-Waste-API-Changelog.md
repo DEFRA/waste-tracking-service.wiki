@@ -39,23 +39,23 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 505:<p>
   updated enum field and description for **sourceOfComponents**, changed CARRIER_PROVIDED to PROVIDED_WITH_WASTE
 - Line 526/531:<p>
-  changed component **name** to **code**
-  updated description of POP to include POP code
-  codes now presented in a table
-  updated business rule
+  changed component **name** to **code**<br>
+  updated description of POP to include POP code<br>
+  codes now presented in a table<br>
+  updated business rule<br>
   updated POP example with code instead of name
-- Line 658/9:<p>
+- Line 673/674:<p>
   introduced **minimum** and **exclusiveMinimum**  to concentration fields
-- Line 661:<p>
+- Line 676<p>
   updated business rule
-- Line 664:<p>
+- Line 681:<p>
   updated description and business rule for list of POP components
-- Line 672:<p>
-  removed **containsHazardous** to **wasteItem** object
-- Line 684:<p>
-  updated description of **sourceOfComponents**
-- Line 699:<p>
-  improved description and links to waste information sites
+- Line 688:<p>
+- Line 694:<p>
+  removed containsHazardous fromrequired field
+  moved **containsHazardous** to **wasteItem** object
+- Line 699/703:<p>
+  updated enum and description of **sourceOfComponents** changed CARRIER_PROVIDED to PROVIDED_WITH_WASTE
 - Line 719:<p>
   added name to required for components of **hazCodes**
 - Line 729:<p>
