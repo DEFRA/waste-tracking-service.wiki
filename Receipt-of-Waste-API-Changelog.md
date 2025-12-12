@@ -52,11 +52,16 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated description and business rule for list of POP components
 - Line 688:<p>
 - Line 694:<p>
-  removed containsHazardous fromrequired field
+  removed containsHazardous from required field
   moved **containsHazardous** to **wasteItem** object
-- Line 699/703:<p>
-  updated enum and description of **sourceOfComponents** changed CARRIER_PROVIDED to PROVIDED_WITH_WASTE
-- Line 719:<p>
+- Line 699/703/713:<p>
+  updated enum and description of **sourceOfComponents** changed CARRIER_PROVIDED to PROVIDED_WITH_WASTE<br>
+  updated example
+- Line 717-723:<p>
+  updated description to **hazCodes**<br>
+  updated link to docs<br>
+  updated example 
+- Line 731:<p>
   added name to required for components of **hazCodes**
 - Line 729:<p>
   added **minimum, exclusiveMinimum** and updated description for concentration of hazardous material
