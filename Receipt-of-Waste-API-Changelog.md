@@ -50,7 +50,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated business rule
 - Line 681:<p>
   updated description and business rule for list of POP components
-- Line 688:<p>
 - Line 694:<p>
   removed containsHazardous from required field
   moved **containsHazardous** to **wasteItem** object
@@ -63,22 +62,27 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated example 
 - Line 731:<p>
   added name to required for components of **hazCodes**
-- Line 729:<p>
-  added **minimum, exclusiveMinimum** and updated description for concentration of hazardous material
-- Line 749:<p>
+- Line 741/742/746:<p>
+  added **minimum, exclusiveMinimum** and updated description and example for concentration of hazardous material
+- Line 762:<p>
   updated description for carrier **registrationNumber**
-- Line 772:<p>
+- Line 786:<p>
   updated description for **reasonForNoRegistrationNumber**
-- Line 798:<p>
-  updated description for **vehicleRegistration**
-- Line 835:<p>
-  updated description for broker **registrationNumber**
-- Line 880:<p>
-  updated description for receiver **authorisationNumbers**
-- Line 936:<p>
-  updated description, business rule and example fields for receiver **regulatoryPositionStatements**
+- Line 793/795/796:<p>
+  Updated business rule
+- Line 817:<p>
+  updated description format for **vehicleRegistration**
+- Line 858/865/870/876:<p>
+  updated description and example for broker **registrationNumber**
+- Line 894:<p>
+  updated field name from **authorisationNumbers** to **authorisationNumber**<br>
+  removed type, minItems and item<br>
+  updated description for receiver **authorisationNumber**<br>
+- Line 948:<p>
+  updated description, business rule and example fields for receiver **regulatoryPositionStatements**<br>
+  inserted minimum in items<br>
 - Line 956:<p>
-  updated and improved links to description of **disposalOrRecoveryCode**
+  updated, reformatted and removed links in description of **disposalOrRecoveryCode**
 - Line 983:<p>
   introduced **minimum** and **exclusiveMinimum** to amount fields
 - Line 998:<p>
