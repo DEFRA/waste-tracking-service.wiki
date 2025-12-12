@@ -80,16 +80,16 @@ Use this Changelog to learn about API specification schema and documentation cha
   updated description for receiver **authorisationNumber**<br>
 - Line 948:<p>
   updated description, business rule and example fields for receiver **regulatoryPositionStatements**<br>
-  inserted minimum in items<br>
-- Line 956:<p>
-  updated, reformatted and removed links in description of **disposalOrRecoveryCode**
-- Line 983:<p>
+  inserted 'minimum' in items field<br>
+- Line 975:<p>
+  updated, reformatted and removed external links in description of **disposalOrRecoveryCode**
+- Line 1170:<p>
   introduced **minimum** and **exclusiveMinimum** to amount fields
-- Line 998:<p>
+- Line 1185:<p>
   changed **validationResult** example field to wasteItems[0].disposalOrRecoveryCodes
-- Line 1009:<p> 
-  changed address **postCode** to **postcode**
-
+- Line 1252-1253:<p>
+  removed complete validation object with "errorType": "MinItems", from **responses**  
+  
 ## 26 September 2025
 ### Features
 
