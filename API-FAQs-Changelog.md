@@ -1,4 +1,4 @@
-# Receipt of Waste API Changelog 
+# Receipt of Waste API FAQs Changelog 
 Use this Changelog to learn about all API FAQs Changelog documentation changes.
 ##  January 02 2026
 ### Features
