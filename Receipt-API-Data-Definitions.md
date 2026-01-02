@@ -1,5 +1,5 @@
 # Receipt of Waste API  Data Definitions Changelog 
-Use this Changelog to learn about all Receipt API Data Definitions documentation changes.
+Use this Changelog to learn about all Data Definitions documentation changes.
 ##  January 02 2026
 ### Features
 
