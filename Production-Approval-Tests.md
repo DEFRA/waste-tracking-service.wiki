@@ -1,7 +1,7 @@
 # Receipt of Waste API Production Approval Tests Changelog 
 Use this Changelog to learn about all Production Approval Tests documentation changes.
-##  January 02 2026
+##  January 2026
 ### Features
 
-- Line  <p>
-  first change here
+- Removed Technical Exceptions and replaced with link to WasteTracking_Developers@defra.gov.uk.
+- Included link to Changelog (this document)
