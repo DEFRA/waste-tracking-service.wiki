@@ -164,3 +164,11 @@ Use this Changelog to learn about API specification schema and documentation cha
   **description** expanded to include links to official D&R codes web site.
 - Line 562:<p>
   Removed regular expression example
+
+## 07 March 2026
+### Features
+
+- Line 25, 95, 179, 238, 289, 334:<p>
+  Changes to the URL in example API calls updated<p>
+  From https://waste-movement-external-api.api.dev.cdp-int.defra.cloud/ to:
+  https://waste-tracking.api.defra.gov.uk/<p>
