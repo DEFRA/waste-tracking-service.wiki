@@ -15,3 +15,9 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
   Added text to line: And there is no carrier registration number, i.e. **registrationNumber** is null
 - Line 176:
   Added text to line: And there is no Consignment Note Code, i.e. **hazardousWasteConsignmentCode** is null
+
+##  April 2026
+### Features
+
+- Line 210:
+  section title 'Technical Exemptions' removed.
