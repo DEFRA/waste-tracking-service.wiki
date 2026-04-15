@@ -172,3 +172,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   Changes to the URL in example API calls updated<p>
   From https://waste-movement-external-api.api.dev.cdp-int.defra.cloud/ to:
   https://waste-tracking.api.defra.gov.uk/<p>
+- Line 406, 407:<p>
+  Improved description of XXXXXX format hazardousWasteConsignmentCode
+  
