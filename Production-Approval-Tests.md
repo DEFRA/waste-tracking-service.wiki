@@ -21,3 +21,5 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
 
 - Line 210:
   section title 'Technical Exemptions' removed.
+- Line 19, 97:
+  updated Dual to multiple EWC codes in test R07
