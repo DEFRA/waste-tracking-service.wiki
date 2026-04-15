@@ -174,4 +174,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   https://waste-tracking.api.defra.gov.uk/<p>
 - Line 406, 407:<p>
   Improved description of XXXXXX format hazardousWasteConsignmentCode
+- Line 530:<p>
+  Improve distinction between Waste Items and number of EWC codes applied to each item<p>
   
