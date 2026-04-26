@@ -5,3 +5,6 @@ Use this Changelog to learn about all Terms of Service documentation changes.
 
 - Line  27/29 <p>
   two new terms of use in Developer Responsibilities
+
+##  April 27th 2026
+### The Terms of service were updated
