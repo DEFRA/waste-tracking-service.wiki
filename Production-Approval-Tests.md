@@ -23,3 +23,10 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
   section title 'Technical Exemptions' removed.<p>
 - Line 19, 97:<p>
   updated Dual to multiple EWC codes in test R07<p>
+
+
+##  May 2026
+### Features
+
+- Line 39 onwards:<p>
+  'basic waste movement' changed to 'waste movement'.<p>
