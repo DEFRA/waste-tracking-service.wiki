@@ -176,4 +176,15 @@ Use this Changelog to learn about API specification schema and documentation cha
   Improved description of XXXXXX format hazardousWasteConsignmentCode
 - Line 530:<p>
   Improve distinction between Waste Items and number of EWC codes applied to each item<p>
+
+## 19th May 2026
+### Features
+
+- Line 27, 28:
+    added: - url: https://waste-tracking.integration.api.defra.gov.uk<p>
+    description: External test environment <p>
+- Line 861:<p>
+  authorisationNumber SEPA added four new codes<p>
+  WML/W/9999999/99, WML/N/9999999/99, WML/E/9999999/99, EAS/P/999999<p>
+  
   
