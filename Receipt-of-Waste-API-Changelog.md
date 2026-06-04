@@ -191,6 +191,6 @@ Use this Changelog to learn about API specification schema and documentation cha
 ### Features  
 
 - Line 418:<p>
-  Changed ""If any wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not required."<p> 3
+  Changed: "If any wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not required."<p> 
   to<p>
   "If all wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not     required."<p>
