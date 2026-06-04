@@ -180,11 +180,16 @@ Use this Changelog to learn about API specification schema and documentation cha
 ## 19th May 2026
 ### Features
 
-- Line 27, 28:
+- Line 27, 28:<p>
     added: - url: https://waste-tracking.integration.api.defra.gov.uk<p>
     description: External test environment <p>
 - Line 861:<p>
   authorisationNumber SEPA added four new codes<p>
   WML/W/9999999/99, WML/N/9999999/99, WML/E/9999999/99, EAS/P/999999<p>
-  
-  
+
+## 4th June 2026
+### Features  
+
+- Line 418:<p>
+  Changed ""If any wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not required."<p>
+  "If all wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not     required."<p>
