@@ -199,5 +199,6 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 857- 862:<p>
   Updated receiver.authorisationNumber to include 5 digit numbers and improved description
-  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api_new_gets.png)
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/authnumber-changes.png
+
   
