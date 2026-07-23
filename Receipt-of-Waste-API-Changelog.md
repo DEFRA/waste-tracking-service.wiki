@@ -194,7 +194,7 @@ Use this Changelog to learn about API specification schema and documentation cha
   Changed ""If any wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not required."<p>
   "If all wasteItems.ewcCodes provided are considered “not hazardous” receiveMovementRequest.hazardousWasteConsignmentCode is not     required."<p>
 
-## 10th July 2026
+## 10th/23rd July 2026
 ### Features  
 
 - Line 857- 862:<p>
@@ -202,4 +202,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/authnumber-changes.png)
   <p>
 
-  
+ - Line 33 and 61:<p>
+   Updated descriptions for POST and PUT methods.
+   <p>
