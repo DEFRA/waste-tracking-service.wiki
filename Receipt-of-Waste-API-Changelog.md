@@ -202,6 +202,6 @@ Use this Changelog to learn about API specification schema and documentation cha
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/authnumber-changes.png)
   <p>
 
- - Line 33 and 61:<p>
+ - Line 33 and 59:<p>
    Updated descriptions for POST and PUT methods.
    <p>
