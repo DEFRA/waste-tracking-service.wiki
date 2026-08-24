@@ -213,8 +213,8 @@ Use this Changelog to learn about API specification schema and documentation cha
   Introduced new header to PUT and POST responses.<p>
 ```code
    headers:
-     service-charge-expiry-date:
-       $ref: "#/components/headers/serviceChargeExpiryDate"
+     x-service-charge-expiry-date:
+       $ref: "#/components/headers/x-service-charge-expiry-date"
 ```
 
 
