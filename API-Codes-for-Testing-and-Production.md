@@ -22,3 +22,14 @@ The production API Code (apiCode) is a mandatory (uuid) field used in a Request 
 ### Using the API Code
 - When software developers begin testing their software against the API, they need to provide a ["Dummy" Test Code](#dummy-test-codes).
 - Once developers have been granted access to the Receipt of Waste API production environment, the Defra Team will issue receivers with an initial <b>Production API Code</b>. This is passed to software developers so that they can set up a working connection to the Receipt of Waste Production service. An organisation can have one or more apiCode. Following receipt of the initial apiCode, the apiCodes for an organisation are produced and managed by that organisation. 
+
+
+##  September 3rd 2026
+### Features
+
+- Line 65 <p>
+  Dummy Code for error code 402 Unpaid Response
+  To test the 402 error response for the `service charge payment expiry date`, a single dummy code is available to test in a POST or PUT request.
+
+  
+
