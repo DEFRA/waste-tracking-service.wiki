@@ -7,3 +7,9 @@ Use this Changelog to learn about API specification schema and documentation cha
 
 - Line 0 - 0 <p>
   Removed diagram of Onboarding Flow
+
+## September 1oth 2026
+### Features
+
+- Line 0 - 0 <p>
+  Changed title to 'Register and Onboard as a Software Provider'
