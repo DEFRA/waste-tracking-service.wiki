@@ -216,5 +216,16 @@ Use this Changelog to learn about API specification schema and documentation cha
      service-charge-expiry-date:
        $ref: "#/components/headers/service-charge-expiry-date"
 ```
+## 7th Sepetember 2026
+### Features 
+
+- Line 890 <p>
+  Updated receiver.authorisationNumber
+  
+  EAWML99999, WML99999, EAWML999999, WML999999, EXX9999XX, EPR/XX9999XX
+
+  For Mobile Deployments (D’s prefix deployment numbers as part of permit numbers) 
+
+  XX9999XX/D9999, XX9999XX/D99999, EPR/XX9999XX/D9999, EPR/XX9999XX/D99999
 
 
