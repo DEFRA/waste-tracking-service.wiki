@@ -216,7 +216,7 @@ Use this Changelog to learn about API specification schema and documentation cha
      service-charge-expiry-date:
        $ref: "#/components/headers/service-charge-expiry-date"
 ```
-## 7th Sepetember 2026
+## 7th September 2026
 ### Features 
 
 - Line 890 <p>
