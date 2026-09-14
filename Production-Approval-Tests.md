@@ -25,8 +25,10 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
   updated Dual to multiple EWC codes in test R07<p>
 
 
-##  May 2026
+##  September 2026
 ### Features
 
-- Line 39 onwards:<p>
-  'basic waste movement' changed to 'waste movement'.<p>
+- Line 07 :<p>
+  Updated paragraph: 'Email the corresponding Waste Tracking IDs used for each of these scenarios, along with your Client ID (do not include your secret), to: WasteTracking_Developers@defra.gov.uk. You can use the same Waste Tracking ID for multiple scenarios. You won't have a Waste Tracking ID for the error scenarios, so in this case, just advise the time tested.'
+<p>
+
