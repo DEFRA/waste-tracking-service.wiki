@@ -32,3 +32,8 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
   Updated paragraph: 'Email the corresponding Waste Tracking IDs used for each of these scenarios, along with your Client ID (do not include your secret), to: WasteTracking_Developers@defra.gov.uk. You can use the same Waste Tracking ID for multiple scenarios. You won't have a Waste Tracking ID for the error scenarios, so in this case, just advise the time tested.'
 <p>
 
+##  October 2026
+### Features
+
+- Line 09:<p>
+  New section for 'Pre-test Your PAT Submissions' Introducing the new endpoint `POST /production-approval-tests`. The new section contains an example of using the endpoint with a cURL script.
