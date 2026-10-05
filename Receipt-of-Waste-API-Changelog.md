@@ -228,4 +228,13 @@ Use this Changelog to learn about API specification schema and documentation cha
 
   XX9999XX/D9999, XX9999XX/D99999, EPR/XX9999XX/D9999, EPR/XX9999XX/D99999
 
+## 5th October 2026
+### Features 
 
+- Line 102<p>
+  Introduced new Endpoint:
+  POST /production-approval-tests
+
+- Line 571<p>
+  /production-approval-tests schemas:<p>
+- patScenario, patResult, patSubmissionResponse
