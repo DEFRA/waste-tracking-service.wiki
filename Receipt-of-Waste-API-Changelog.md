@@ -234,7 +234,6 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 102<p>
   Introduced new Endpoint:
   POST /production-approval-tests
-
   ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api_post_approval_tests.png)
 
 
