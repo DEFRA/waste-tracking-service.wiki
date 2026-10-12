@@ -235,6 +235,9 @@ Use this Changelog to learn about API specification schema and documentation cha
   Introduced new Endpoint:
   POST /production-approval-tests
 
+  ![alt text](https://github.com/DEFRA/waste-tracking-service/blob/main/changelog/api_post_approval tests.png)
+
+
 - Line 571<p>
   /production-approval-tests schemas:<p>
 - patScenario, patResult, patSubmissionResponse
