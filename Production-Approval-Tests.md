@@ -35,8 +35,8 @@ Use this Changelog to learn about all Production Approval Tests documentation ch
 ##  October 2026
 ### Features
 
-- Line 09:<p>
+- Line 06 - 39:<p>
   New section for 'Pre-test Your PAT Submissions' Introducing the new endpoint `POST /production-approval-tests`. 
 
- - Line 23:<p>
-   The new section contains an example of using the endpoint with a cURL script.
+- Line 246:<p>
+  New section contains examples of using the endpoint with a cURL script and examples of responses
