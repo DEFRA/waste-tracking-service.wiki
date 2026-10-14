@@ -18,7 +18,7 @@ Updated the appropriate text for `apiCode` description in the page: API codes fo
 
 The production API Code (apiCode) is a mandatory (uuid) field used in a Request Body (receiveMovementRequest) of the Receipt API POST or PUT request. It is a unique sixteen byte identifier for the receiving organisation. 
 
-[![API Code listed in API Specifaction](api-apiCode.png)](api-apiCode.png)
+[![API Code listed in API Specifaction (api-apiCode.png)](api-apiCode.png)
 ### Using the API Code
 - When software developers begin testing their software against the API, they need to provide a ["Dummy" Test Code](#dummy-test-codes).
 - Once developers have been granted access to the Receipt of Waste API production environment, the Defra Team will issue receivers with an initial <b>Production API Code</b>. This is passed to software developers so that they can set up a working connection to the Receipt of Waste Production service. An organisation can have one or more apiCode. Following receipt of the initial apiCode, the apiCodes for an organisation are produced and managed by that organisation. 
