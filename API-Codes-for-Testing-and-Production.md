@@ -34,4 +34,4 @@ The production API Code (apiCode) is a mandatory (uuid) field used in a Request 
 ##  October 14th 2026
 ### Features<p>
 
-    Replaced second bullet point in section 'Using the API Code'
+    Replaced second bullet point in section Using the API Code.
