@@ -32,6 +32,6 @@ The production API Code (apiCode) is a mandatory (uuid) field used in a Request 
   To test the 402 error response for the `service charge payment expiry date`, a single dummy code is available to test in a POST or PUT request.
 
 ##  October 14th 2026
-### Features
+### Features<p>
 
     Replaced second bullet point in section 'Using the API Code'
