@@ -22,3 +22,8 @@ Use this Changelog to learn about Getting Started Guide documentation changes.
   - For receivers: <font color="blue"><b>WasteTracking_Testing@defra.gov.uk</b></font>
 
   - All users can also post questions/comments in our discussions forum using this link <a href="https://github.com/DEFRA/waste-tracking- service/discussions"></a>.
+
+## October 14th 2026
+### Features
+
+-  Updated 'Getting started' steps instructions to cater for PAT self service testing.
