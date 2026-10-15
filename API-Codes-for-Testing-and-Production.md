@@ -27,13 +27,16 @@ The production API Code (apiCode) is a mandatory (uuid) field used in a Request 
 ##  September 3rd 2026
 ### Features
 
-- Line 65 <p>
+- Line 65}: <p>
   Dummy Code for error code 402 Unpaid Response
   To test the 402 error response for the `service charge payment expiry date`, a single dummy code is available to test in a POST or PUT request.
 
+
 ##  October 14th 2026
 ### Features<p>
+ 
+- Line 13: <p>
 
-    - Replaced second bullet point in section Using the API Code.
-    - - Once developers have been granted access to the Receipt of Waste API production environment they can begin onboarding waste organisations. The waste organisation must [register](https://www.gov.uk/guidance/report-receipt-of-waste) to report receipt of waste. After registration the waste organisation will be provided with an apiCode (API code). The apiCode is passed to software developers so that they can set up a working connection to the Receipt of Waste Production service. An organisation can have one or more apiCodes. Following receipt of the initial apiCode, the apiCodes for an organisation are produced and managed by that organisation. 
+  Replaced second bullet point in section Using the API Code.<p>
+  Once developers have been granted access to the Receipt of Waste API production environment they can begin onboarding waste organisations. The waste    organisation must [register](https://www.gov.uk/guidance/report-receipt-of-waste) to report receipt of waste. After registration the waste organisation will be provided with an apiCode (API code). The apiCode is passed to software developers so that they can set up a working connection to the Receipt of Waste Production service. An organisation can have one or more apiCodes. Following receipt of the initial apiCode, the apiCodes for an organisation are produced and managed by that organisation. 
     
