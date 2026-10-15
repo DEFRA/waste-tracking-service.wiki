@@ -36,7 +36,6 @@ The production API Code (apiCode) is a mandatory (uuid) field used in a Request 
 ### Features<p>
  
 - Line 13: <p>
-
-  Replaced second bullet point in section Using the API Code.<p>
+  Replaced second bullet point in section <b>Using the API Code</b>.<p>
   Once developers have been granted access to the Receipt of Waste API production environment they can begin onboarding waste organisations. The waste    organisation must [register](https://www.gov.uk/guidance/report-receipt-of-waste) to report receipt of waste. After registration the waste organisation will be provided with an apiCode (API code). The apiCode is passed to software developers so that they can set up a working connection to the Receipt of Waste Production service. An organisation can have one or more apiCodes. Following receipt of the initial apiCode, the apiCodes for an organisation are produced and managed by that organisation. 
     
