@@ -240,3 +240,13 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 571<p>
   /production-approval-tests schemas:<p>
 - patScenario, patResult, patSubmissionResponse
+
+
+## 21st October 2026
+### Features 
+
+- Line 874<p>
+  Introduced new 'concentrationOperator' field:
+  Indicates how the actual concentration compares with the value provided in concentration.<p>
+  < means the actual concentration is less than the supplied value.<p>
+  > means the actual concentration is greater than the supplied value.<p>
