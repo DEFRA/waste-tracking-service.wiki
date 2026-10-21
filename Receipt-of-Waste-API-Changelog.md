@@ -248,5 +248,5 @@ Use this Changelog to learn about API specification schema and documentation cha
 - Line 874<p>
   Introduced new 'concentrationOperator' field:
   Indicates how the actual concentration compares with the value provided in concentration.<p>
-  < means the actual concentration is less than the supplied value.<p>
-  > means the actual concentration is greater than the supplied value.<p>
+  "<" means the actual concentration is less than the supplied value.<p>
+  ">" means the actual concentration is greater than the supplied value.<p>
