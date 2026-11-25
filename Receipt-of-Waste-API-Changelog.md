@@ -250,3 +250,37 @@ Use this Changelog to learn about API specification schema and documentation cha
   Indicates how the actual concentration compares with the value provided in concentration.<p>
   "<" means the actual concentration is less than the supplied value.<p>
   ">" means the actual concentration is greater than the supplied value.<p>
+
+
+## 19th November 2026
+### Features 
+
+- Line 1027<p>
+  Introduced new value for reasonForNoRegistrationNumber in API Specification.<p>
+  FIXED_CONVEYANCE - Waste moved by a fixed conveyance system, such as a conveyor, pipeline or similar infrastructure, where a waste carrier registration is not required.
+
+
+## 19th November 2026
+### Features 
+
+- Line 877 and 978<p>
+  Introduced new nullable value for concentrationOperator. This affects receivers submitting movements that include any POPs or Hazardous concentration Waste items
+
+
+## 19th November 2026
+### Features 
+
+- Line 1016 and 1109<p>
+  New SEPA rgistrationNumber numbers. EAS/P/9999999
+  WCR/ZZZZZZ – where ZZZZZZ is a 6-character combination of letters and numbers, for example, WCR/02bd5f, plus<p>
+  EAS/R/9999999, SCO/999999/B, SCO/999999/CB, SEA/999999/CB, SNO/999999/CB, SWE/999999/CB
+
+
+## 19th November 2026
+### Features 
+
+ - Line 246<p>
+   Introduces European Waste Catalogue (EWC) codes that meet new EU legislation for Northern Ireland. These new codes will also be  included in GET ewc-codes method.
+
+
+
